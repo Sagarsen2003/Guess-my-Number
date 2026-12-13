@@ -1,11 +1,16 @@
 <div align="center">
 
+<img src="./starter/logo.png" alt="Guess My Number Logo" width="84" />
+
 # 🎯 Guess My Number!
 
 **Retro Arcade Number-Guessing Browser Game with Live Score Tracking, High/Low Hints, and Persistent Session Highscore**
 
 Built with vanilla **HTML5**, **CSS3**, and **JavaScript** — guess the hidden number between **1 and 20**, follow instant **Too High / Too Low** feedback, beat your best score across rounds, and restart cleanly without reloading the page.
 
+### [Live Demo — Play Guess My Number!](https://sagarsen2003.github.io/Guess-my-Number/)
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-GitHub_Pages-60b347?style=for-the-badge&logo=githubpages&logoColor=white)](https://sagarsen2003.github.io/Guess-my-Number/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -18,8 +23,9 @@ Developed by **[Sagar Sengupta](https://github.com/Sagarsen2003)**
 
 ## Demo
 
-### Interactive Gameplay Walkthrough
+### Live Working Site & Gameplay Walkthrough
 
+> **Live Website:** https://sagarsen2003.github.io/Guess-my-Number/  
 > Live browser capture showing empty-input validation (`⛔ No Number!`), low/high hints (`📉 Too Low!` / `📈 Too High!`) with live score decrement, winning Round 1 (`🎉 Correct Number!`, green `#60b347` celebration backdrop, widened secret box, and Highscore `18`), resetting via **Again!** while keeping the Highscore intact, and winning Round 2 to set a new Highscore of `19`.
 
 <div align="center">
@@ -111,9 +117,11 @@ flowchart TD
 ## Key Features
 
 - **Retro Pixel Arcade UI**: Styled with the `'Press Start 2P'` font, high-contrast `#222` dark canvas, `#eee` crisp blocks, and `#60b347` victory screen.
+- **Custom Pixel-Art Browser Tab Icon**: Includes `favicon.svg`, `favicon.ico`, `favicon-32x32.png`, and `logo.png` styled to match the mystery block and green accent palette.
 - **Instant High / Low Guidance**: Gives immediate directional clues (`📈 Too High!` / `📉 Too Low!`) and input validation (`⛔ No Number!`) on every check.
 - **20-Point Countdown & Session Highscore**: Starts every round at `20`, deducts `1` point per wrong guess, and retains your top score across **Again!** resets.
 - **Post-Round State Lock**: Prevents accidental score changes or false wins after a round has ended in victory or defeat.
+- **Live GitHub Pages Deployment**: Automatically published to GitHub Pages on pushes to `main` via `.github/workflows/deploy.yml`.
 - **Zero External Runtime Dependencies**: Built purely with standard HTML5, CSS3, and ES6+ JavaScript.
 
 ---
@@ -122,6 +130,9 @@ flowchart TD
 
 ```text
 Guess-my-Number/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml                 # Automated GitHub Pages build & deploy workflow
 ├── docs/
 │   ├── demo/
 │   │   └── guess-number-demo.gif      # Animated multi-round gameplay & reset walkthrough
@@ -132,7 +143,11 @@ Guess-my-Number/
 │       └── 04-game-lost.png           # Game over state (Score 0, Highscore preserved)
 ├── starter/
 │   ├── .prettierrc                    # Code formatting rules (singleQuote, arrowParens)
-│   ├── index.html                     # Game markup (header, number box, input, scoreboard)
+│   ├── favicon-32x32.png              # 32×32 PNG browser tab icon
+│   ├── favicon.ico                    # Multi-resolution ICO favicon (16×16 & 32×32)
+│   ├── favicon.svg                    # Vector pixel-art SVG favicon
+│   ├── logo.png                       # 256×256 PNG icon for Apple Touch & README header
+│   ├── index.html                     # Game markup, favicon links, number box & controls
 │   ├── style.css                      # Retro styling, Press Start 2P font, layout & buttons
 │   └── script.js                      # Game state, guess validation, win/loss & reset logic
 └── README.md                          # Project documentation, demo & working guide
